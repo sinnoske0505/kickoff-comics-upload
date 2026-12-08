@@ -1,6 +1,6 @@
-# 킥오프코믹스 성과 (2026-12-08 KST)
+# 킥오프코믹스 성과 (2026-12-09 KST)
 
-팔로워 13 · 게시물 103
+팔로워 13 · 게시물 104
 
 순위 기준: 평소 대비 배수(outlier, 같은 종류 중앙값 대비) → 보내기/도달. 조회수 자체는 참고만.
 
@@ -8,7 +8,6 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | CAROUSEL_ALBUM | [2026-11-30_donnarumma-nightmare](https://www.instagram.com/p/DgXJyrGnNLj/) | 2026-11-30 | 10 | 6 | 10.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-11-29_pochettino-brentford-presser](https://www.instagram.com/p/DgTtv5ukcg_/) | 2026-11-29 | 8 | 2 | 8.0 | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-11-27_alonso-presser](https://www.instagram.com/p/DgPBS8DkY2u/) | 2026-11-27 | 7 | 2 | 7.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-11-28_alonso-fofana-presser](https://www.instagram.com/p/DgRJydEjaMB/) | 2026-11-28 | 6 | 1 | 6.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-02_liverpool-sunderland](https://www.instagram.com/p/Dgd1IeECR2k/) | 2026-12-03 | 5 | 1 | 5.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-02_brentford-arsenal](https://www.instagram.com/p/DgdtuhoFs0B/) | 2026-12-02 | 4 | 1 | 4.0 | 0.0 | 0.0 | 0.0 | 0 | - |
@@ -28,6 +27,7 @@
 | REELS | [2026-11-30_arsenal-city-pundits-reel](https://www.instagram.com/reel/DgXCxd8zBlt/) | 2026-11-30 | 1380 | 1147 | 1.05 | 0.0 | 1.7 | - | 0 | 14089 |
 | CAROUSEL_ALBUM | [2026-12-07_jaissle-lebris-derby-presser](https://www.instagram.com/p/DgpTrLcoUqw/) | 2026-12-07 | 1 | 1 | 1.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_dezerbi-arteta-derby-apology-presser](https://www.instagram.com/p/DgoUpuloN74/) | 2026-12-07 | 1 | 1 | 1.0 | 0.0 | 0.0 | 0.0 | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-06_newcastle-sunderland](https://www.instagram.com/p/DgnXJ34HZjk/) | 2026-12-06 | 1 | 1 | 1.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_chelsea-liverpool](https://www.instagram.com/p/Dgklmk8FZTE/) | 2026-12-05 | 1 | 1 | 1.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_pochettino-coventry-presser](https://www.instagram.com/p/DgkIRCqFgHq/) | 2026-12-05 | 1 | 1 | 1.0 | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-03_arteta-brentford-reaction-presser](https://www.instagram.com/p/DgeBwJ_Dua9/) | 2026-12-03 | 1 | 1 | 1.0 | 0.0 | 0.0 | 0.0 | 0 | - |
@@ -39,10 +39,10 @@
 | REELS | [2026-11-28_forest-chelsea-reel](https://www.instagram.com/reel/DgRXDK-Jt2t/) | 2026-11-28 | 352 | 296 | 0.27 | 0.0 | 0.0 | - | 0 | 9940 |
 | REELS | [2026-11-27_alonso-presser-reel](https://www.instagram.com/reel/DgPKVmjSXHn/) | 2026-11-27 | 237 | 218 | 0.18 | 0.0 | 0.0 | - | 0 | 5892 |
 | REELS | [2026-11-29_pundit-pay-reel](https://www.instagram.com/reel/DgSl8tySzBs/) | 2026-11-28 | 205 | 167 | 0.16 | 0.0 | 0.0 | - | 0 | 11045 |
+| CAROUSEL_ALBUM | [2026-12-08_pochettino-leipzig-presser](https://www.instagram.com/p/Dgq54txlj9c/) | 2026-12-08 | 0 | 0 | 0.0 | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_atletico-betis](https://www.instagram.com/p/Dgn_9NGDK6r/) | 2026-12-06 | 0 | 0 | 0.0 | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_juventus-udinese](https://www.instagram.com/p/DgnydUpmpf_/) | 2026-12-06 | 0 | 0 | 0.0 | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_tottenham-arsenal](https://www.instagram.com/p/DgnmRR2GnF5/) | 2026-12-06 | 0 | 0 | 0.0 | - | - | - | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-06_newcastle-sunderland](https://www.instagram.com/p/DgnXJ34HZjk/) | 2026-12-06 | 0 | 0 | 0.0 | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_pochettino-coventry-reaction-presser](https://www.instagram.com/p/DgmsZJ1oIQA/) | 2026-12-06 | 0 | 0 | 0.0 | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_brentford-mancity](https://www.instagram.com/p/Dgljw7Plb-G/) | 2026-12-06 | 0 | 0 | 0.0 | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_barcelona-celta](https://www.instagram.com/p/DglcfikFMxu/) | 2026-12-05 | 0 | 0 | 0.0 | - | - | - | 0 | - |
