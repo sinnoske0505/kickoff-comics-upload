@@ -1,6 +1,6 @@
-# 킥오프코믹스 성과 (2026-12-11 KST)
+# 킥오프코믹스 성과 (2026-12-12 KST)
 
-팔로워 13 · 게시물 116
+팔로워 13 · 게시물 118
 
 순위 기준: 평소 대비 배수(outlier, 같은 종류 중앙값 대비) → 보내기/도달. 조회수 자체는 참고만.
 
@@ -9,6 +9,8 @@
 | REELS | [2026-11-30_dezerbi-maddison-corner-reel](https://www.instagram.com/reel/DgXR1SSgqXS/) | 2026-11-30 | 1463 | 1233 | 1.01 | 0.8 | 0.8 | - | 0 | 12408 |
 | REELS | [2026-11-30_arsenal-mancity-reel](https://www.instagram.com/reel/DgW7r6RJoo7/) | 2026-11-30 | 1450 | 1189 | 1.0 | 0.0 | 0.8 | - | 0 | 14034 |
 | REELS | [2026-11-30_arsenal-city-pundits-reel](https://www.instagram.com/reel/DgXCxd8zBlt/) | 2026-11-30 | 1380 | 1147 | 0.95 | 0.0 | 1.7 | - | 0 | 14105 |
+| CAROUSEL_ALBUM | [2026-12-12_arteta-bournemouth-presser](https://www.instagram.com/p/Dg1MlAQEaL8/) | 2026-12-12 | 0 | 0 | - | - | - | - | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-11_maresca-chelsea-reunion-presser](https://www.instagram.com/p/DgzlRGxkR94/) | 2026-12-11 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-10_dezerbi-hull-presser](https://www.instagram.com/p/DgynflulH6d/) | 2026-12-11 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-10_bournemouth-plzen](https://www.instagram.com/p/Dgya_pAFVKh/) | 2026-12-11 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-10_milan-sunderland](https://www.instagram.com/p/DgyTyFIFbQd/) | 2026-12-10 | 0 | 0 | - | - | - | - | 0 | - |
@@ -54,5 +56,3 @@
 | CAROUSEL_ALBUM | [2026-11-30_arsenal-city-numbers](https://www.instagram.com/p/DgW0VBmFn7J/) | 2026-11-30 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-11-30_arteta-maresca-presser](https://www.instagram.com/p/DgWS6-empP4/) | 2026-11-30 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-11-30_como-juventus](https://www.instagram.com/p/DgV6EfNlivQ/) | 2026-11-29 | 0 | 0 | - | - | - | - | 0 | - |
-| CAROUSEL_ALBUM | [2026-11-30_arsenal-mancity](https://www.instagram.com/p/DgVkNuqHYdq/) | 2026-11-29 | 0 | 0 | - | - | - | - | 0 | - |
-| CAROUSEL_ALBUM | [2026-11-30_palace-hull](https://www.instagram.com/p/DgVVO86lH0n/) | 2026-11-29 | 0 | 0 | - | - | - | - | 0 | - |
