@@ -1,23 +1,26 @@
-# 킥오프코믹스 성과 (2026-12-15 KST)
+# 킥오프코믹스 성과 (2026-12-16 KST)
 
-팔로워 12 · 게시물 130
+팔로워 12 · 게시물 132
 
 순위 기준: 평소 대비 배수(outlier, 같은 종류 중앙값 대비) → 보내기/도달. 조회수 자체는 참고만.
 
 | 종류 | 편 | 게시 | 조회 | 도달 | 배수 | 보내기/1천 | 저장/1천 | 팔로우/1천 | 댓글 | 평균시청(ms) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| REELS | [2026-12-15_hull-spurs-reel](https://www.instagram.com/reel/Dg8-e0-zTGB/) | 2026-12-15 | 1457 | 1185 | 1.75 | 0.8 | 0.0 | - | 0 | 9283 |
-| REELS | [2026-12-14_palace-manutd-reel](https://www.instagram.com/reel/Dg74pwZTPkq/) | 2026-12-14 | 211 | 188 | 0.25 | 0.0 | 0.0 | - | 0 | 8023 |
+| REELS | [2026-12-15_hull-spurs-reel](https://www.instagram.com/reel/Dg8-e0-zTGB/) | 2026-12-15 | 1536 | 1253 | 6.3 | 0.8 | 0.0 | - | 0 | 9408 |
+| REELS | [2026-12-14_palace-manutd-reel](https://www.instagram.com/reel/Dg74pwZTPkq/) | 2026-12-14 | 244 | 227 | 1.0 | 0.0 | 0.0 | - | 0 | 8146 |
+| REELS | [2026-12-16_maresca-var-audio-presser-reel](https://www.instagram.com/reel/Dg_lWNOo_ao/) | 2026-12-16 | 160 | 124 | 0.66 | 0.0 | 0.0 | - | 0 | 10841 |
+| CAROUSEL_ALBUM | [2026-12-16_maresca-var-audio-presser](https://www.instagram.com/p/Dg_s-ZjgK6V/) | 2026-12-16 | 0 | 0 | - | - | - | - | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-15_dezerbi-hull-reaction-presser](https://www.instagram.com/p/Dg933tuEQhE/) | 2026-12-15 | 1 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-14_pochettino-palace-reaction-presser](https://www.instagram.com/p/Dg7SuxumwKE/) | 2026-12-14 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-14_arteta-bournemouth-reaction-presser](https://www.instagram.com/p/Dg6VMAIG1ls/) | 2026-12-14 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-13_realmadrid-osasuna](https://www.instagram.com/p/Dg6JMPqDqWL/) | 2026-12-14 | 3 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-13_palace-manutd](https://www.instagram.com/p/Dg57Gb9GSDw/) | 2026-12-13 | 0 | 0 | - | - | - | - | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-13_realmadrid-osasuna](https://www.instagram.com/p/Dg6JMPqDqWL/) | 2026-12-14 | 4 | 2 | - | 0.0 | 0.0 | 0.0 | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-13_palace-manutd](https://www.instagram.com/p/Dg57Gb9GSDw/) | 2026-12-13 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-13_coventry-villa](https://www.instagram.com/p/Dg5oODND7_M/) | 2026-12-13 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-13_sunderland-forest](https://www.instagram.com/p/Dg5g1gulqg1/) | 2026-12-13 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-13_arsenal-bournemouth](https://www.instagram.com/p/Dg5YZOxiQA9/) | 2026-12-13 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-13_iraola-leeds-reaction-presser](https://www.instagram.com/p/Dg4vMhXmyj1/) | 2026-12-13 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-13_maresca-alonso-city-chelsea-presser](https://www.instagram.com/p/Dg3wtWLjNP8/) | 2026-12-13 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-12_mancity-chelsea](https://www.instagram.com/p/Dg3IRJomrs-/) | 2026-12-12 | 2 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-12_mancity-chelsea](https://www.instagram.com/p/Dg3IRJomrs-/) | 2026-12-12 | 3 | 2 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-12_ipswich-newcastle](https://www.instagram.com/p/Dg26cFdmJU6/) | 2026-12-12 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-12_pochettino-palace-presser](https://www.instagram.com/p/Dg2KKB5luwi/) | 2026-12-12 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-12_arteta-bournemouth-presser](https://www.instagram.com/p/Dg1MlAQEaL8/) | 2026-12-12 | 0 | 0 | - | - | - | - | 0 | - |
@@ -29,7 +32,7 @@
 | CAROUSEL_ALBUM | [2026-12-10_iraola-porto-reaction-presser](https://www.instagram.com/p/DgxBhcklmko/) | 2026-12-10 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-10_arteta-mourinho-madrid-reaction-presser](https://www.instagram.com/p/DgwDBjaDYh_/) | 2026-12-10 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-09_liverpool-porto](https://www.instagram.com/p/Dgv2LX-lCWV/) | 2026-12-10 | 0 | 0 | - | - | - | - | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-09_arsenal-realmadrid](https://www.instagram.com/p/DgvuISlic9Q/) | 2026-12-09 | 0 | 0 | - | - | - | - | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-09_arsenal-realmadrid](https://www.instagram.com/p/DgvuISlic9Q/) | 2026-12-09 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-09_maresca-barcelona-reaction-presser](https://www.instagram.com/p/DgubnEUG8-5/) | 2026-12-09 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-09_arteta-mourinho-madrid-presser](https://www.instagram.com/p/DgteMROlvwx/) | 2026-12-09 | 4 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-08_manutd-leipzig](https://www.instagram.com/p/DgtRPrkHbhg/) | 2026-12-09 | 0 | 0 | - | - | - | - | 0 | - |
@@ -41,8 +44,8 @@
 | CAROUSEL_ALBUM | [2026-12-06_juventus-udinese](https://www.instagram.com/p/DgnydUpmpf_/) | 2026-12-06 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_tottenham-arsenal](https://www.instagram.com/p/DgnmRR2GnF5/) | 2026-12-06 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-06_newcastle-sunderland](https://www.instagram.com/p/DgnXJ34HZjk/) | 2026-12-06 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-06_pochettino-coventry-reaction-presser](https://www.instagram.com/p/DgmsZJ1oIQA/) | 2026-12-06 | 0 | 0 | - | - | - | - | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-06_alonso-liverpool-reaction-presser](https://www.instagram.com/p/DglvF9noA28/) | 2026-12-06 | 2 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-06_pochettino-coventry-reaction-presser](https://www.instagram.com/p/DgmsZJ1oIQA/) | 2026-12-06 | 2 | 0 | - | - | - | - | 0 | - |
+| CAROUSEL_ALBUM | [2026-12-06_alonso-liverpool-reaction-presser](https://www.instagram.com/p/DglvF9noA28/) | 2026-12-06 | 5 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_brentford-mancity](https://www.instagram.com/p/Dgljw7Plb-G/) | 2026-12-06 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_barcelona-celta](https://www.instagram.com/p/DglcfikFMxu/) | 2026-12-05 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-05_villa-palace](https://www.instagram.com/p/DglHchkj8eI/) | 2026-12-05 | 2 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
@@ -53,6 +56,3 @@
 | CAROUSEL_ALBUM | [2026-12-04_maresca-brentford-presser](https://www.instagram.com/p/DghjoTWFHzw/) | 2026-12-04 | 0 | 0 | - | - | - | - | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-04_dezerbi-fulham-presser](https://www.instagram.com/p/DggmmkeDC6R/) | 2026-12-04 | 3 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
 | CAROUSEL_ALBUM | [2026-12-03_alonso-palace-reaction-presser](https://www.instagram.com/p/Dge-qXuFUEW/) | 2026-12-03 | 0 | 0 | - | - | - | - | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-03_arteta-brentford-reaction-presser](https://www.instagram.com/p/DgeBwJ_Dua9/) | 2026-12-03 | 1 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-02_liverpool-sunderland](https://www.instagram.com/p/Dgd1IeECR2k/) | 2026-12-03 | 5 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
-| CAROUSEL_ALBUM | [2026-12-02_brentford-arsenal](https://www.instagram.com/p/DgdtuhoFs0B/) | 2026-12-02 | 4 | 1 | - | 0.0 | 0.0 | 0.0 | 0 | - |
