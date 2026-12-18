@@ -1,0 +1,1 @@
+2026-12-18 11:09 ApiError: [GET me] {"error":{"message":"Error validating access token: The user has not authorized application 2364149841073977.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Agg0h7B5N_GKAWhtuflRS8o"}}
