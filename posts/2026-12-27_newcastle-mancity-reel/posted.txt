@@ -1,0 +1,6 @@
+posted_at: 2026-12-27 13:53 KST
+method: manual, iPhone app (sub phone iPhone 13 via iPhone Mirroring)
+music: Back In Black - AC/DC (volume 33)
+ai_label: on
+caption: caption.txt (copied via tools/copy/169.html)
+cover: in-app frame "GVARDIOL FINDS HAALAND" (draft blocked cover editor; reelcover image not used)
