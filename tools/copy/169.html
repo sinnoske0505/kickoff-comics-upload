@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>copy</title></head><body style="font-family:-apple-system;padding:16px">
+<button id="b" style="font-size:28px;padding:20px 40px;width:100%">COPY CAPTION</button>
+<p id="s" style="font-size:20px"></p>
+<textarea id="t" style="width:100%;height:300px;font-size:14px">Donnarumma threw it. Straight to Newcastle. 😳
+
+Newcastle 1-2 Man City at St James&#x27; Park on Boxing Day:
+17&#x27; Haaland runs onto Gvardiol&#x27;s pass and finishes low and hard.
+41&#x27; Donnarumma throws the ball straight to Jacob Murphy, who lobs him from outside the box.
+44&#x27; Doku cuts in from the left and curls it in from the edge of the box, set up by Haaland.
+
+City go second, three points behind Arsenal.
+
+What decided it: Haaland, Doku or the keeper&#x27;s gift? 👇
+
+Sources: Newcastle United match report, PA (via 101 Great Goals), NBC Sports. Fan-made comic. Not affiliated with any club, league, broadcaster or player.
+
+#ManCity #NewcastleUnited #Haaland #Doku #PremierLeague</textarea>
+<script>
+const txt="Donnarumma threw it. Straight to Newcastle. \ud83d\ude33\n\nNewcastle 1-2 Man City at St James' Park on Boxing Day:\n17' Haaland runs onto Gvardiol's pass and finishes low and hard.\n41' Donnarumma throws the ball straight to Jacob Murphy, who lobs him from outside the box.\n44' Doku cuts in from the left and curls it in from the edge of the box, set up by Haaland.\n\nCity go second, three points behind Arsenal.\n\nWhat decided it: Haaland, Doku or the keeper's gift? \ud83d\udc47\n\nSources: Newcastle United match report, PA (via 101 Great Goals), NBC Sports. Fan-made comic. Not affiliated with any club, league, broadcaster or player.\n\n#ManCity #NewcastleUnited #Haaland #Doku #PremierLeague";
+document.getElementById('b').onclick=async()=>{
+ try{await navigator.clipboard.writeText(txt);document.getElementById('s').textContent='COPIED ✅';}
+ catch(e){const t=document.getElementById('t');t.focus();t.select();t.setSelectionRange(0,99999);document.execCommand('copy');document.getElementById('s').textContent='copied (fallback)';}
+};
+</script></body></html>
